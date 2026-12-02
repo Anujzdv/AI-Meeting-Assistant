@@ -4,11 +4,11 @@ Streamlit app for transcribing meeting recordings, generating summaries and acti
 
 ## Screenshots
 
-![Upload a recording or explore the sample meeting](docs/screenshots/workspace.png)
+![Upload a recording or explore the sample meeting](docs/screenshots/workspace-crop-v2.png)
 
-![Simulated audio preparation, transcription, note generation, and indexing](docs/screenshots/workflow.png)
+![Simulated audio preparation, transcription, note generation, and indexing](docs/screenshots/workflow-crop-v2.png)
 
-![Meeting summary, decisions, action items, and transcript chat](docs/screenshots/notes-and-chat.png)
+![Meeting summary, decisions, action items, and transcript chat](docs/screenshots/notes-and-chat-crop-v2.png)
 
 ## Run locally
 
